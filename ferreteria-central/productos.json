@@ -1,0 +1,134 @@
+[
+  {
+    "model": "catalogo.producto",
+    "pk": 1,
+    "fields": {
+      "nombre": "Martillo de Uña Carpintero 16 oz",
+      "descripcion": "Martillo de acero forjado con mango ergonómico antideslizante para trabajos de carpintería.",
+      "precio": 8990,
+      "stock": 20,
+      "imagen": "productos/martillo.jpg"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 2,
+    "fields": {
+      "nombre": "Serrucho Profesional para Madera 20 pulgadas",
+      "descripcion": "Hoja de acero templado con dientes triscados para cortes precisos en carpintería.",
+      "precio": 11990,
+      "stock": 15,
+      "imagen": "productos/serrucho.jpg"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 3,
+    "fields": {
+      "nombre": "Prensa Esquinera para Carpintería 90°",
+      "descripcion": "Herramienta de sujeción ideal para armado de muebles y marcos.",
+      "precio": 6490,
+      "stock": 30,
+      "imagen": "productos/prensa.jpg"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 4,
+    "fields": {
+      "nombre": "Cincel para Madera Set x 4 piezas",
+      "descripcion": "Juego de gubias y cinceles con mangos reforzados para tallado y rebajes.",
+      "precio": 14990,
+      "stock": 12,
+      "imagen": "productos/cincel.jpg"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 5,
+    "fields": {
+      "nombre": "Cemento Especial de Alta Resistencia 25 kg",
+      "descripcion": "Saco de cemento ideal para obras de construcción y fundaciones.",
+      "precio": 5490,
+      "stock": 100,
+      "imagen": "productos/cemento.jpg"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 6,
+    "fields": {
+      "nombre": "Fierro de Construcción Estriado 12 mm",
+      "descripcion": "Barra de acero para refuerzo estructural en hormigón armado.",
+      "precio": 7890,
+      "stock": 80,
+      "imagen": "productos/fierro.jpg"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 7,
+    "fields": {
+      "nombre": "Pintura Esmalte al Agua Blanco 1 Galón",
+      "descripcion": "Pintura lavable de alto rendimiento para interiores y exteriores.",
+      "precio": 19990,
+      "stock": 25,
+      "imagen": "productos/pintura.jpg"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 8,
+    "fields": {
+      "nombre": "Adhesivo de Contacto Multiuso 1 Litro",
+      "descripcion": "Pegamento de alto poder de agarre para carpintería, laminados y caucho.",
+      "precio": 9990,
+      "stock": 40,
+      "imagen": "productos/adhesivo.jpg"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 9,
+    "fields": {
+      "nombre": "Llave Monomando para Cocina Cromada",
+      "descripcion": "Llave de gasfitería con cuello flexible y alta durabilidad contra la corrosión.",
+      "precio": 18990,
+      "stock": 18,
+      "imagen": "productos/llave.jpg"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 10,
+    "fields": {
+      "nombre": "Tubo de PVC Sanitario 110 mm x 3 metros",
+      "descripcion": "Tubería resistente para sistemas de desagüe y conducción de fluidos en gasfitería.",
+      "precio": 12490,
+      "stock": 35,
+      "imagen": "productos/tubo.jpg"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 11,
+    "fields": {
+      "nombre": "Cable Eléctrico Unipolar 2.5 mm Rollo 100m",
+      "descripcion": "Conductor de cobre flexible para instalaciones eléctricas domiciliarias seguras.",
+      "precio": 24990,
+      "stock": 14,
+      "imagen": "productos/cable.jpg"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 12,
+    "fields": {
+      "nombre": "Interruptor Doble Sobrepuesto para Electricidad",
+      "descripcion": "Módulo de interruptor de pared doble para control de iluminación.",
+      "precio": 2990,
+      "stock": 50,
+      "imagen": "productos/interruptor.jpg"
+    }
+  }
+]

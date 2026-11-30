@@ -1,0 +1,442 @@
+[
+  {
+    "model": "catalogo.producto",
+    "pk": 1,
+    "fields": {
+      "nombre": "Martillo carpintero Tramontina 25 mm",
+      "descripcion": "Martillo de uña Tramontina con mango de madera, apto para armado y reparación de muebles en el clima húmedo de Osorno.",
+      "precio": 7990,
+      "stock": 24,
+      "categoria": "Carpintería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 2,
+    "fields": {
+      "nombre": "Sierra circular Makita 7 1/4 pulgadas",
+      "descripcion": "Sierra circular eléctrica para cortes rectos en madera y tableros; incluye guía y disco de dientes de carburo.",
+      "precio": 119990,
+      "stock": 6,
+      "categoria": "Carpintería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 3,
+    "fields": {
+      "nombre": "Serrucho carpintero 20 pulgadas",
+      "descripcion": "Serrucho manual de hoja templada para cortes generales en madera de obra y tabiquería.",
+      "precio": 9990,
+      "stock": 18,
+      "categoria": "Carpintería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 4,
+    "fields": {
+      "nombre": "Juego de formones para madera 4 piezas",
+      "descripcion": "Set de formones de acero con anchos variados para ensambles, rebajes y terminaciones de carpintería.",
+      "precio": 16990,
+      "stock": 10,
+      "categoria": "Carpintería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 5,
+    "fields": {
+      "nombre": "Prensa sargento rápida 12 pulgadas",
+      "descripcion": "Prensa de sujeción rápida para fijar piezas y paneles durante el encolado o montaje.",
+      "precio": 12990,
+      "stock": 14,
+      "categoria": "Carpintería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 6,
+    "fields": {
+      "nombre": "Escuadra carpintera metálica 12 pulgadas",
+      "descripcion": "Escuadra graduada para marcar y comprobar ángulos rectos en muebles y estructuras de madera.",
+      "precio": 5990,
+      "stock": 20,
+      "categoria": "Carpintería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 7,
+    "fields": {
+      "nombre": "Cepillo manual para madera número 4",
+      "descripcion": "Cepillo manual de banco con cuchilla ajustable para emparejar cantos y superficies de madera.",
+      "precio": 24990,
+      "stock": 7,
+      "categoria": "Carpintería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 8,
+    "fields": {
+      "nombre": "Lijadora orbital Makita 240 W",
+      "descripcion": "Lijadora orbital compacta para preparar puertas, muebles y revestimientos de madera antes de pintar.",
+      "precio": 69990,
+      "stock": 5,
+      "categoria": "Carpintería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 9,
+    "fields": {
+      "nombre": "Adhesivo cola fría para madera 1 kg",
+      "descripcion": "Adhesivo PVA de uso interior para uniones de madera, muebles y trabajos escolares.",
+      "precio": 4990,
+      "stock": 32,
+      "categoria": "Carpintería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 10,
+    "fields": {
+      "nombre": "Tornillos para volcanita punta fina 6 x 1 pulgada, caja 1000",
+      "descripcion": "Tornillos fosfatados para fijación de planchas de yeso-cartón a perfiles metálicos interiores.",
+      "precio": 8990,
+      "stock": 28,
+      "categoria": "Carpintería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 11,
+    "fields": {
+      "nombre": "Cemento corriente Polpaico 25 kg",
+      "descripcion": "Saco de cemento para morteros, radieres y reparaciones; almacenar protegido de la humedad del sur.",
+      "precio": 5990,
+      "stock": 120,
+      "categoria": "Construcción"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 12,
+    "fields": {
+      "nombre": "Fierro estriado A630-420H 12 mm x 6 m",
+      "descripcion": "Barra de acero para refuerzo de hormigón en fundaciones, cadenas y pilares de obra.",
+      "precio": 8990,
+      "stock": 90,
+      "categoria": "Construcción"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 13,
+    "fields": {
+      "nombre": "Malla Acma C-92 panel 2,6 x 5 m",
+      "descripcion": "Panel electrosoldado para refuerzo de radieres y losas de proyectos habitacionales.",
+      "precio": 32990,
+      "stock": 22,
+      "categoria": "Construcción"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 14,
+    "fields": {
+      "nombre": "Carretilla obra 90 litros reforzada",
+      "descripcion": "Carretilla de acero con rueda neumática para traslado de áridos y materiales en obra.",
+      "precio": 49990,
+      "stock": 8,
+      "categoria": "Construcción"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 15,
+    "fields": {
+      "nombre": "Pala punta huevo con mango",
+      "descripcion": "Pala de acero para excavación y movimiento de tierra en trabajos de construcción.",
+      "precio": 12990,
+      "stock": 16,
+      "categoria": "Construcción"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 16,
+    "fields": {
+      "nombre": "Plancha Zincalum acanalada 0,35 mm x 3,66 m",
+      "descripcion": "Plancha para cubierta y revestimiento exterior, adecuada para proteger construcciones de la lluvia.",
+      "precio": 14990,
+      "stock": 45,
+      "categoria": "Construcción"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 17,
+    "fields": {
+      "nombre": "Terciado estructural pino 15 mm 1,22 x 2,44 m",
+      "descripcion": "Panel estructural de pino para techumbres, tabiques y cierres; mantener seco antes de instalar.",
+      "precio": 27990,
+      "stock": 30,
+      "categoria": "Construcción"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 18,
+    "fields": {
+      "nombre": "Membrana hidrófuga para techumbre 1,5 x 40 m",
+      "descripcion": "Barrera de agua y viento para cubiertas y muros, útil como protección adicional ante lluvias.",
+      "precio": 39990,
+      "stock": 12,
+      "categoria": "Construcción"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 19,
+    "fields": {
+      "nombre": "Nivel magnético aluminio 60 cm",
+      "descripcion": "Nivel de burbuja con base magnética para montaje de estructuras, perfiles y terminaciones.",
+      "precio": 11990,
+      "stock": 11,
+      "categoria": "Construcción"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 20,
+    "fields": {
+      "nombre": "Clavadora inalámbrica Einhell 18 V",
+      "descripcion": "Clavadora a batería para trabajos de montaje y terminaciones; compatible con clavos de acabado.",
+      "precio": 109990,
+      "stock": 4,
+      "categoria": "Construcción"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 21,
+    "fields": {
+      "nombre": "Esmalte anticorrosivo Ceresita gris 1 galón",
+      "descripcion": "Pintura de protección para rejas, portones y estructuras metálicas expuestas a humedad.",
+      "precio": 24990,
+      "stock": 18,
+      "categoria": "Pintura"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 22,
+    "fields": {
+      "nombre": "Óleo opaco exterior blanco 1 galón",
+      "descripcion": "Recubrimiento para superficies exteriores de madera y metal, con acabado opaco.",
+      "precio": 27990,
+      "stock": 13,
+      "categoria": "Pintura"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 23,
+    "fields": {
+      "nombre": "Impregnante para madera nogal 1 galón",
+      "descripcion": "Protector y tintura para cercos, revestimientos y muebles de madera expuestos al exterior.",
+      "precio": 22990,
+      "stock": 15,
+      "categoria": "Pintura"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 24,
+    "fields": {
+      "nombre": "Rodillo chiporro 18 cm con mango",
+      "descripcion": "Rodillo de pelo medio para aplicar pinturas en muros y superficies con textura moderada.",
+      "precio": 4990,
+      "stock": 26,
+      "categoria": "Pintura"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 25,
+    "fields": {
+      "nombre": "Brocha cerda natural 3 pulgadas",
+      "descripcion": "Brocha de cerda natural para esmaltes y barnices en puertas, marcos y superficies de madera.",
+      "precio": 3990,
+      "stock": 30,
+      "categoria": "Pintura"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 26,
+    "fields": {
+      "nombre": "Tubo PVC sanitario gris 110 mm x 3 m",
+      "descripcion": "Tubería para evacuación de aguas servidas en instalaciones sanitarias domiciliarias.",
+      "precio": 13990,
+      "stock": 34,
+      "categoria": "Gasfitería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 27,
+    "fields": {
+      "nombre": "Llave de paso bola bronce 1/2 pulgada",
+      "descripcion": "Válvula de corte de bronce para instalaciones de agua potable con conexión roscada.",
+      "precio": 6990,
+      "stock": 20,
+      "categoria": "Gasfitería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 28,
+    "fields": {
+      "nombre": "Flexible agua potable 1/2 x 40 cm",
+      "descripcion": "Conector flexible trenzado para lavamanos, lavaplatos y artefactos sanitarios.",
+      "precio": 3990,
+      "stock": 40,
+      "categoria": "Gasfitería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 29,
+    "fields": {
+      "nombre": "Adhesivo PVC Vinilit 250 cc",
+      "descripcion": "Adhesivo para unión de tuberías y fittings de PVC sanitario, aplicar sobre superficies limpias.",
+      "precio": 5990,
+      "stock": 24,
+      "categoria": "Gasfitería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 30,
+    "fields": {
+      "nombre": "Cinta teflón alta densidad 1/2 pulgada",
+      "descripcion": "Cinta selladora para roscas de conexiones de agua, útil en reparaciones domiciliarias.",
+      "precio": 1290,
+      "stock": 60,
+      "categoria": "Gasfitería"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 31,
+    "fields": {
+      "nombre": "Cable EVA libre de halógeno 1,5 mm² rollo 100 m",
+      "descripcion": "Conductor de cobre aislado para circuitos de iluminación en instalaciones interiores.",
+      "precio": 29990,
+      "stock": 12,
+      "categoria": "Electricidad"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 32,
+    "fields": {
+      "nombre": "Cable EVA libre de halógeno 2,5 mm² rollo 100 m",
+      "descripcion": "Conductor de cobre para circuitos de enchufes y usos generales en instalaciones interiores.",
+      "precio": 46990,
+      "stock": 10,
+      "categoria": "Electricidad"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 33,
+    "fields": {
+      "nombre": "Interruptor automático termomagnético 1P 16 A",
+      "descripcion": "Disyuntor modular de un polo para protección de circuitos eléctricos domiciliarios.",
+      "precio": 6990,
+      "stock": 20,
+      "categoria": "Electricidad"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 34,
+    "fields": {
+      "nombre": "Interruptor automático termomagnético 1P 20 A",
+      "descripcion": "Disyuntor modular de un polo para tableros eléctricos; seleccionar según cálculo de la instalación.",
+      "precio": 6990,
+      "stock": 18,
+      "categoria": "Electricidad"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 35,
+    "fields": {
+      "nombre": "Protector diferencial 2P 25 A 30 mA",
+      "descripcion": "Interruptor diferencial bipolar para protección de personas ante corrientes de fuga.",
+      "precio": 24990,
+      "stock": 8,
+      "categoria": "Electricidad"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 36,
+    "fields": {
+      "nombre": "Tubo conduit PVC 20 mm x 3 m",
+      "descripcion": "Tubo rígido para canalización y protección de conductores en instalaciones eléctricas.",
+      "precio": 1990,
+      "stock": 55,
+      "categoria": "Electricidad"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 37,
+    "fields": {
+      "nombre": "Caja de derivación estanca IP65 100 x 100 mm",
+      "descripcion": "Caja plástica con tapa para proteger empalmes y derivaciones en zonas expuestas a humedad.",
+      "precio": 4990,
+      "stock": 25,
+      "categoria": "Electricidad"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 38,
+    "fields": {
+      "nombre": "Enchufe doble embutido 10 A blanco",
+      "descripcion": "Módulo doble para instalación empotrada en cajas eléctricas interiores.",
+      "precio": 5990,
+      "stock": 22,
+      "categoria": "Electricidad"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 39,
+    "fields": {
+      "nombre": "Cinta aislante PVC negra 18 mm x 20 m",
+      "descripcion": "Cinta aislante para identificación y aislamiento de conductores en trabajos eléctricos.",
+      "precio": 1490,
+      "stock": 50,
+      "categoria": "Electricidad"
+    }
+  },
+  {
+    "model": "catalogo.producto",
+    "pk": 40,
+    "fields": {
+      "nombre": "Tablero eléctrico embutido 8 módulos",
+      "descripcion": "Gabinete para montaje interior de protecciones modulares en instalaciones domiciliarias.",
+      "precio": 12990,
+      "stock": 9,
+      "categoria": "Electricidad"
+    }
+  }
+]

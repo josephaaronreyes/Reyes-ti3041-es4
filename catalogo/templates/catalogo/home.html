@@ -1,0 +1,85 @@
+{% extends 'catalogo/base.html' %}
+{% load humanize %}
+
+{% block title %}Inicio - Ferretería Central{% endblock %}
+{% block html_class %}home-page{% endblock %}
+
+{% block content %}
+<section class="home-snap-section p-4 p-md-5 mb-5 rounded-4 text-white" style="background: linear-gradient(120deg, var(--brand-dark), var(--brand-accent));">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+            <span class="badge rounded-pill mb-3 px-3 py-2" style="background-color: rgba(16, 185, 129, 0.18); color: #6EE7B7;">Todo para tu próximo proyecto</span>
+            <h1 class="display-5 fw-bold mb-3">Construye tus ideas con confianza.</h1>
+            <p class="lead mb-4 text-white-50">Encuentra herramientas, materiales y asesoría experta en un solo lugar.</p>
+            <div class="d-flex flex-wrap gap-3">
+                <a href="{% url 'lista_productos' %}" class="btn btn-success btn-lg px-4" style="background-color: var(--brand-green); border-color: var(--brand-green);">Ver catálogo</a>
+                <a href="{% url 'lista_productos' %}?q=Herramientas" class="btn btn-outline-light btn-lg px-4">Explorar productos</a>
+            </div>
+        </div>
+        <div class="col-lg-4 text-center d-none d-lg-block">
+            <i class="fa-solid fa-screwdriver-wrench" style="font-size: 8rem; color: #6EE7B7;" aria-hidden="true"></i>
+        </div>
+    </div>
+</section>
+
+<section class="home-snap-section offers-section mb-5" aria-labelledby="offers-title">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-3">
+        <div>
+            <span class="offer-eyebrow"><i class="fa-solid fa-bolt me-2" aria-hidden="true"></i>Precios especiales</span>
+            <h2 id="offers-title" class="h2 fw-bold mb-0">Ofertas del Día</h2>
+        </div>
+        <a href="{% url 'lista_productos' %}" class="btn btn-outline-secondary fw-semibold">Ver catálogo <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i></a>
+    </div>
+    <div class="offers-track" aria-label="Productos con 15% de descuento">
+        {% for oferta in ofertas %}
+        <article class="card card-product offer-card">
+            <div class="offer-image">
+                <span class="offer-badge">-15%</span>
+                {% if oferta.producto.imagen %}
+                    <img src="{{ oferta.producto.imagen.url }}" alt="{{ oferta.producto.nombre }}">
+                {% else %}
+                    <i class="fa-solid fa-screwdriver-wrench offer-placeholder" aria-hidden="true"></i>
+                {% endif %}
+            </div>
+            <div class="card-body d-flex flex-column">
+                <h3 class="card-title fw-bold fs-6">{{ oferta.producto.nombre }}</h3>
+                <p class="text-muted small flex-grow-1">{{ oferta.producto.descripcion|truncatechars:76 }}</p>
+                <div class="d-flex align-items-baseline gap-2 mb-3">
+                    <del class="offer-old-price">${{ oferta.precio_anterior|intcomma }}</del>
+                    <span class="offer-price">${{ oferta.precio_oferta|intcomma }}</span>
+                </div>
+                <a href="{% url 'detalle_producto' oferta.producto.id %}" class="btn btn-success fw-semibold">Ver producto</a>
+            </div>
+        </article>
+        {% empty %}
+        <p class="text-muted mb-0">Pronto tendremos nuevas ofertas para ti.</p>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="home-snap-section" aria-label="Beneficios">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <article class="card card-product h-100 p-4">
+                <div class="mb-3" style="color: var(--brand-green); font-size: 1.75rem;"><i class="fa-solid fa-truck-fast" aria-hidden="true"></i></div>
+                <h2 class="h5 fw-bold">Despacho rápido</h2>
+                <p class="text-muted mb-0">Recibe tus materiales a tiempo y mantén tu proyecto en marcha.</p>
+            </article>
+        </div>
+        <div class="col-md-4">
+            <article class="card card-product h-100 p-4">
+                <div class="mb-3" style="color: var(--brand-green); font-size: 1.75rem;"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+                <h2 class="h5 fw-bold">Garantía total</h2>
+                <p class="text-muted mb-0">Productos seleccionados con respaldo para comprar con tranquilidad.</p>
+            </article>
+        </div>
+        <div class="col-md-4">
+            <article class="card card-product h-100 p-4">
+                <div class="mb-3" style="color: var(--brand-green); font-size: 1.75rem;"><i class="fa-solid fa-headset" aria-hidden="true"></i></div>
+                <h2 class="h5 fw-bold">Atención experta</h2>
+                <p class="text-muted mb-0">Te ayudamos a encontrar lo que necesitas para cada trabajo.</p>
+            </article>
+        </div>
+    </div>
+</section>
+{% endblock %}

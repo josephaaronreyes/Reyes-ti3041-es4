@@ -1,0 +1,17 @@
+{% extends 'catalogo/base.html' %}
+
+{% block title %}Mi cuenta - Ferretería Central{% endblock %}
+
+{% block content %}
+<section class="card card-product p-4 p-md-5">
+    <span class="text-uppercase small fw-bold" style="color: var(--brand-green);">Mi cuenta</span>
+    <h1 class="h2 fw-bold mt-2">¡Hola{% if request.user.is_authenticated %}, {{ request.user.username }}{% endif %}!</h1>
+    <p class="text-muted">Desde aquí puedes consultar tus boletas o seguir comprando para tu proyecto.</p>
+    <div class="d-flex flex-wrap gap-3 mt-2">
+        <a href="{% url 'historial_boletas' %}" class="btn btn-success" style="background-color: var(--brand-green); border-color: var(--brand-green);">
+            <i class="fa-solid fa-receipt me-2" aria-hidden="true"></i>Ver mis boletas
+        </a>
+        <a href="{% url 'lista_productos' %}" class="btn btn-outline-secondary">Ir al catálogo</a>
+    </div>
+</section>
+{% endblock %}

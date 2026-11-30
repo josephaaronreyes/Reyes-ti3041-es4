@@ -1,0 +1,51 @@
+{% extends 'catalogo/base.html' %}
+
+{% block title %}Carrito - Ferretería Central{% endblock %}
+
+{% block content %}
+<h1 class="h2 fw-bold mb-4">Tu carrito</h1>
+{% if items %}
+    <div class="card card-product">
+        <div class="table-responsive">
+            <table class="table align-middle mb-0">
+                <thead><tr><th>Producto</th><th>Cantidad</th><th>Precio</th><th>Subtotal</th><th>Acciones</th></tr></thead>
+                <tbody>
+                    {% for item in items %}
+                        <tr>
+                            <td class="fw-semibold">{{ item.producto.nombre }}</td>
+                            <td>
+                                <form action="{% url 'actualizar_cantidad_carrito' item.producto.id %}" method="post" class="d-flex align-items-center gap-2">
+                                    {% csrf_token %}
+                                    <label class="visually-hidden" for="cantidad-{{ item.producto.id }}">Cantidad de {{ item.producto.nombre }}</label>
+                                    <input id="cantidad-{{ item.producto.id }}" class="form-control form-control-sm" type="number" name="cantidad" min="0" max="{{ item.producto.stock }}" value="{{ item.cantidad }}" required style="width: 88px;">
+                                    <button type="submit" class="btn btn-success btn-sm fw-semibold">Actualizar</button>
+                                </form>
+                                <small class="text-muted">0 elimina el producto</small>
+                            </td>
+                            <td>${{ item.producto.precio }}</td>
+                            <td class="fw-semibold">${{ item.subtotal }}</td>
+                            <td>
+                                <form action="{% url 'quitar_del_carrito' item.producto.id %}" method="post">
+                                    {% csrf_token %}
+                                    <button type="submit" class="btn btn-outline-secondary btn-sm fw-semibold">
+                                        <i class="fa-solid fa-trash-can me-1" aria-hidden="true"></i>Eliminar
+                                    </button>
+                                </form>
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+                <tfoot><tr><th colspan="3" class="text-end">Total</th><th>${{ total }}</th><th></th></tr></tfoot>
+            </table>
+        </div>
+    </div>
+    <div class="mt-4"><a href="{% url 'lista_productos' %}" class="btn btn-outline-secondary">Seguir comprando</a></div>
+{% else %}
+    <div class="card card-product p-5 text-center">
+        <i class="fa-solid fa-cart-shopping fa-2x mb-3" style="color: var(--brand-accent);" aria-hidden="true"></i>
+        <h2 class="h5 fw-bold">Tu carrito está vacío</h2>
+        <p class="text-muted">Explora el catálogo y agrega productos para continuar.</p>
+        <a href="{% url 'lista_productos' %}" class="btn btn-success mx-auto" style="background-color: var(--brand-green); border-color: var(--brand-green);">Ver catálogo</a>
+    </div>
+{% endif %}
+{% endblock %}

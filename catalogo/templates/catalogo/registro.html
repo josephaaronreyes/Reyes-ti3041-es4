@@ -1,0 +1,73 @@
+{% extends 'catalogo/base.html' %}
+
+{% block title %}Crear cuenta - Ferretería Central{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center py-4">
+    <div class="col-md-7 col-lg-5">
+        <div class="card border-0 shadow-lg rounded-4 overflow-hidden" style="background-color: #101827; border-top: 4px solid var(--brand-accent);">
+            <div class="bg-warning" style="height: 6px;"></div>
+            <div class="card-body p-4 p-lg-5">
+                <div class="text-center mb-4">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width: 56px; height: 56px; background: rgba(245, 158, 11, 0.14); color: var(--brand-accent);">
+                        <i class="fa-solid fa-user-plus fa-lg"></i>
+                    </div>
+                    <h1 class="h3 fw-bold text-light mb-1">Crear una cuenta</h1>
+                    <p class="text-muted mb-0">Únete a Ferretería Central y compra con confianza.</p>
+                </div>
+
+                <form method="post">
+                    {% csrf_token %}
+                    {% if form.non_field_errors %}
+                        <div class="alert alert-danger" role="alert">{{ form.non_field_errors }}</div>
+                    {% endif %}
+                    {% for field in form %}
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold text-light" for="{{ field.id_for_label }}">{{ field.label }}</label>
+                            {{ field }}
+                            {% if field.help_text %}<div class="form-text text-secondary">{{ field.help_text }}</div>{% endif %}
+                            {% for error in field.errors %}<div class="text-danger small mt-1">{{ error }}</div>{% endfor %}
+                        </div>
+                    {% endfor %}
+                    <button type="submit" class="btn btn-warning w-100 fw-bold text-dark mt-2" style="background-color: var(--brand-accent); border-color: var(--brand-accent);">
+                        <i class="fa-solid fa-user-check me-2" aria-hidden="true"></i>Completar Registro
+                    </button>
+                </form>
+
+                <p class="mt-4 mb-0 text-center text-muted">
+                    ¿Ya tienes cuenta? <a href="{% url 'login' %}" class="text-warning text-decoration-none fw-semibold">Inicia sesión</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    #id_first_name,
+    #id_email,
+    #id_telefono,
+    #id_username,
+    #id_password1,
+    #id_password2 {
+        background-color: #0b0f19 !important;
+        color: #f8fafc !important;
+        border: 1px solid rgba(148, 163, 184, 0.4) !important;
+        border-radius: 0.75rem !important;
+        padding: 0.8rem 0.9rem !important;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    #id_first_name:focus,
+    #id_email:focus,
+    #id_telefono:focus,
+    #id_username:focus,
+    #id_password1:focus,
+    #id_password2:focus {
+        background-color: #0b0f19 !important;
+        border-color: var(--brand-accent) !important;
+        box-shadow: 0 0 0 0.2rem rgba(245, 158, 11, 0.25) !important;
+        color: #f8fafc !important;
+        outline: none !important;
+    }
+</style>
+{% endblock %}

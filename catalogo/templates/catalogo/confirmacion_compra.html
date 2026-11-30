@@ -1,0 +1,20 @@
+{% extends 'catalogo/base.html' %}
+
+{% block title %}Compra confirmada - Ferretería Central{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card card-product p-5 text-center border-success">
+            <div class="mb-4 d-inline-flex align-items-center justify-content-center mx-auto rounded-circle" style="width: 80px; height: 80px; background: rgba(16, 185, 129, 0.15); color: var(--brand-green);">
+                <i class="fa-solid fa-circle-check fa-2x"></i>
+            </div>
+            <h1 class="h3 fw-bold mb-3">¡Compra realizada con éxito!</h1>
+            <p class="text-muted mb-4">Tu pago fue confirmado y el stock de los productos ha sido actualizado correctamente.</p>
+            <a href="{% url 'home' %}" class="btn btn-success fw-bold px-4" style="background-color: var(--brand-green); border-color: var(--brand-green);">
+                <i class="fa-solid fa-house me-2" aria-hidden="true"></i>Volver al inicio
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}
